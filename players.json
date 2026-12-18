@@ -1,0 +1,402 @@
+[
+  {
+    "id": "P001",
+    "name": "Ben Stokes",
+    "country": "England",
+    "role": "ALL-ROUNDER",
+    "basePrice": 2.0,
+    "set": "AL1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P002",
+    "name": "Deepak Hooda",
+    "country": "India",
+    "role": "ALL-ROUNDER",
+    "basePrice": 0.75,
+    "set": "AL1",
+    "status": "Capped",
+    "overseas": false
+  },
+  {
+    "id": "P003",
+    "name": "Duan Jansen",
+    "country": "South Africa",
+    "role": "ALL-ROUNDER",
+    "basePrice": 1.0,
+    "set": "AL1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P004",
+    "name": "Nathan Smith",
+    "country": "New Zealand",
+    "role": "ALL-ROUNDER",
+    "basePrice": 1.0,
+    "set": "AL1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P005",
+    "name": "Rachin Ravindra",
+    "country": "New Zealand",
+    "role": "ALL-ROUNDER",
+    "basePrice": 2.0,
+    "set": "AL1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P006",
+    "name": "Shamar Springer",
+    "country": "West Indies",
+    "role": "ALL-ROUNDER",
+    "basePrice": 0.75,
+    "set": "AL1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P007",
+    "name": "Rahmanullah Gurbaz",
+    "country": "Afghanistan",
+    "role": "WICKETKEEPER",
+    "basePrice": 2.0,
+    "set": "WK1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P008",
+    "name": "Connor Esterhuizen",
+    "country": "South Africa",
+    "role": "WICKETKEEPER",
+    "basePrice": 0.75,
+    "set": "WK1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P009",
+    "name": "Rahul Tripathi",
+    "country": "India",
+    "role": "WICKETKEEPER",
+    "basePrice": 0.75,
+    "set": "WK1",
+    "status": "Capped",
+    "overseas": false
+  },
+  {
+    "id": "P010",
+    "name": "Shai Hope",
+    "country": "West Indies",
+    "role": "WICKETKEEPER",
+    "basePrice": 2.0,
+    "set": "WK1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P011",
+    "name": "Akash Deep",
+    "country": "India",
+    "role": "BOWLER",
+    "basePrice": 1.0,
+    "set": "FA1",
+    "status": "Capped",
+    "overseas": false
+  },
+  {
+    "id": "P012",
+    "name": "Anrich Nortje",
+    "country": "South Africa",
+    "role": "BOWLER",
+    "basePrice": 2.0,
+    "set": "FA1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P013",
+    "name": "Avesh Khan",
+    "country": "India",
+    "role": "BOWLER",
+    "basePrice": 2.0,
+    "set": "FA1",
+    "status": "Capped",
+    "overseas": false
+  },
+  {
+    "id": "P014",
+    "name": "Deepak Chahar",
+    "country": "India",
+    "role": "BOWLER",
+    "basePrice": 2.0,
+    "set": "FA1",
+    "status": "Capped",
+    "overseas": false
+  },
+  {
+    "id": "P015",
+    "name": "Jaydev Unadkat",
+    "country": "India",
+    "role": "BOWLER",
+    "basePrice": 1.0,
+    "set": "FA1",
+    "status": "Capped",
+    "overseas": false
+  },
+  {
+    "id": "P016",
+    "name": "Matheesha Pathirana",
+    "country": "Sri Lanka",
+    "role": "BOWLER",
+    "basePrice": 2.0,
+    "set": "FA1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P017",
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "role": "BOWLER",
+    "basePrice": 2.0,
+    "set": "FA1",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P018",
+    "name": "Tushar Deshpande",
+    "country": "India",
+    "role": "BOWLER",
+    "basePrice": 1.0,
+    "set": "FA1",
+    "status": "Capped",
+    "overseas": false
+  },
+  {
+    "id": "P019",
+    "name": "Himmat Singh",
+    "country": "India",
+    "role": "BATTER",
+    "basePrice": 0.3,
+    "set": "UBA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P020",
+    "name": "Mahipal Lomror",
+    "country": "India",
+    "role": "BATTER",
+    "basePrice": 0.4,
+    "set": "UBA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P021",
+    "name": "Nitish Rana",
+    "country": "India",
+    "role": "BATTER",
+    "basePrice": 0.5,
+    "set": "UBA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P022",
+    "name": "Pukhraj Mann",
+    "country": "India",
+    "role": "BATTER",
+    "basePrice": 0.3,
+    "set": "UBA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P023",
+    "name": "Sahil Parakh",
+    "country": "India",
+    "role": "BATTER",
+    "basePrice": 0.3,
+    "set": "UBA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P024",
+    "name": "Shahrukh Khan",
+    "country": "India",
+    "role": "BATTER",
+    "basePrice": 0.3,
+    "set": "UBA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P025",
+    "name": "Uday Saharan",
+    "country": "India",
+    "role": "BATTER",
+    "basePrice": 0.3,
+    "set": "UBA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P026",
+    "name": "Yash Dhull",
+    "country": "India",
+    "role": "BATTER",
+    "basePrice": 0.3,
+    "set": "UBA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P027",
+    "name": "Nehal Wadhera",
+    "country": "India",
+    "role": "ALL-ROUNDER",
+    "basePrice": 0.3,
+    "set": "UAL1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P028",
+    "name": "Prashant Veer",
+    "country": "India",
+    "role": "ALL-ROUNDER",
+    "basePrice": 0.3,
+    "set": "UAL1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P029",
+    "name": "Abhishek Porel",
+    "country": "India",
+    "role": "WICKETKEEPER",
+    "basePrice": 0.4,
+    "set": "UWK1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P030",
+    "name": "Bipin Saurabh",
+    "country": "India",
+    "role": "WICKETKEEPER",
+    "basePrice": 0.3,
+    "set": "UWK1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P031",
+    "name": "Mohammed Azharuddeen",
+    "country": "India",
+    "role": "WICKETKEEPER",
+    "basePrice": 0.3,
+    "set": "UWK1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P032",
+    "name": "Abhilash Shetty",
+    "country": "India",
+    "role": "BOWLER",
+    "basePrice": 0.3,
+    "set": "UFA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P033",
+    "name": "Raj Limbani",
+    "country": "India",
+    "role": "BOWLER",
+    "basePrice": 0.3,
+    "set": "UFA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P034",
+    "name": "Satyanarayana Raju",
+    "country": "India",
+    "role": "BOWLER",
+    "basePrice": 0.3,
+    "set": "UFA1",
+    "status": "Uncapped",
+    "overseas": false
+  },
+  {
+    "id": "P035",
+    "name": "Dan Lawrence",
+    "country": "England",
+    "role": "ALL-ROUNDER",
+    "basePrice": 2.0,
+    "set": "AL2",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P036",
+    "name": "James Coles",
+    "country": "England",
+    "role": "ALL-ROUNDER",
+    "basePrice": 0.75,
+    "set": "AL2",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P037",
+    "name": "Keemo Paul",
+    "country": "West Indies",
+    "role": "ALL-ROUNDER",
+    "basePrice": 1.5,
+    "set": "AL2",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P038",
+    "name": "Tom Curran",
+    "country": "England",
+    "role": "ALL-ROUNDER",
+    "basePrice": 2.0,
+    "set": "AL2",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P039",
+    "name": "Wiaan Mulder",
+    "country": "South Africa",
+    "role": "ALL-ROUNDER",
+    "basePrice": 2.0,
+    "set": "AL2",
+    "status": "Capped",
+    "overseas": true
+  },
+  {
+    "id": "P040",
+    "name": "Sonny Baker",
+    "country": "England",
+    "role": "BOWLER",
+    "basePrice": 2.0,
+    "set": "FA2",
+    "status": "Capped",
+    "overseas": true
+  }
+]
