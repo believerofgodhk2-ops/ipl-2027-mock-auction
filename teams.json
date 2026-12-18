@@ -1,0 +1,92 @@
+[
+  {
+    "id": "CSK",
+    "name": "Chennai Super Kings",
+    "short": "CSK",
+    "color": "#f6c343",
+    "purse": 28.05,
+    "slots": 6,
+    "overseasSlots": 2
+  },
+  {
+    "id": "MI",
+    "name": "Mumbai Indians",
+    "short": "MI",
+    "color": "#4ea5ff",
+    "purse": 30.25,
+    "slots": 9,
+    "overseasSlots": 2
+  },
+  {
+    "id": "RCB",
+    "name": "Royal Challengers Bengaluru",
+    "short": "RCB",
+    "color": "#ef4444",
+    "purse": 14.15,
+    "slots": 5,
+    "overseasSlots": 1
+  },
+  {
+    "id": "KKR",
+    "name": "Kolkata Knight Riders",
+    "short": "KKR",
+    "color": "#a78bfa",
+    "purse": 41.65,
+    "slots": 8,
+    "overseasSlots": 3
+  },
+  {
+    "id": "SRH",
+    "name": "Sunrisers Hyderabad",
+    "short": "SRH",
+    "color": "#fb923c",
+    "purse": 40.15,
+    "slots": 7,
+    "overseasSlots": 3
+  },
+  {
+    "id": "DC",
+    "name": "Delhi Capitals",
+    "short": "DC",
+    "color": "#60a5fa",
+    "purse": 39.5,
+    "slots": 9,
+    "overseasSlots": 4
+  },
+  {
+    "id": "RR",
+    "name": "Rajasthan Royals",
+    "short": "RR",
+    "color": "#f472b6",
+    "purse": 27.05,
+    "slots": 6,
+    "overseasSlots": 3
+  },
+  {
+    "id": "PBKS",
+    "name": "Punjab Kings",
+    "short": "PBKS",
+    "color": "#f87171",
+    "purse": 25.6,
+    "slots": 7,
+    "overseasSlots": 3
+  },
+  {
+    "id": "GT",
+    "name": "Gujarat Titans",
+    "short": "GT",
+    "color": "#94a3b8",
+    "purse": 8.75,
+    "slots": 3,
+    "overseasSlots": 2
+  },
+  {
+    "id": "LSG",
+    "name": "Lucknow Super Giants",
+    "short": "LSG",
+    "purse": 50.85,
+    "slots": 8,
+    "overseasSlots": 4,
+    "color": "#38bdf8"
+  }
+]
